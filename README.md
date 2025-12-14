@@ -1,23 +1,23 @@
-# Solubility Prediction Project (LogS_300K)
+# Solubility Prediction Project 
 
-Dieses Projekt untersucht verschiedene Machine-Learning-Methoden zur
-Vorhersage der Löslichkeit (`LogS_300K`) von Molekülen basierend auf
-strukturbezogenen und physikochemischen Features.
+This project investigates various machine learning methods for
+predicting the solubility (`LogS_300K`) of molecules based on
+structure-related and physicochemical features.
 
-Der Fokus liegt auf:
+The focus is on:
 
-- Datenaufbereitung und Feature Engineering
-- Modellierung mit XGBoost und CatBoost
-- Hyperparameter-Optimierung mittels Optuna
+- Data preparation and feature engineering
+- Modeling with XGBoost and CatBoost
+- Hyperparameter optimization using Optuna
 
 ---
 
-# Daten
+# Data
 
-Die Eingabedaten enthalten:
+The input data contains:
 
-- originale Daten: https://github.com/levakrasnovs/BigSolDBv2.0/tree/main
-- numerische Solute- und Solvent-Features  
-- Zielvariable: `LogS_300K`
-- Feature-Auswahl erfolgt ausschließlich über numerische Spalten:
+- Original data: https://github.com/levakrasnovs/BigSolDBv2.0/tree/main
+- RDKit features: used to calculate molecular descriptors
+- Hansen solubility parameters: https://datarepository.wolframcloud.com/resources/JoshuaSchrier_Hansen-Solubility-Parameters/
+
 
